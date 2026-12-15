@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KakoDrops Price Index</title>
-<meta name="description" content="KakoDrops Price Index dataset notes: 1,352 finds live 15 Dec 2026; median $28.70 from the 12 Dec 2026 census, median prices by category.">
+<title>KakoDrops Price Index — December 2026 census</title>
+<meta name="description" content="KakoDrops Price Index dataset notes: 1,352 finds live 15 Dec 2026; median $28.70, 533 under $25, category medians and QC photo data from the 12 Dec 2026 census.">
 <link rel="icon" type="image/png" href="kakodrops-logo.png">
 <style>
 :root{--orange:#ff6201;--navy:#07182e;--navy2:#0b2547;--card:#0e2c52;--line:rgba(255,255,255,.12);--text:#f4f7fb;--muted:#b8c7da}
 *{box-sizing:border-box}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 480px at 85% -10%,rgba(255,98,1,.28),transparent 60%),linear-gradient(180deg,var(--navy2),var(--navy) 420px);color:var(--text);line-height:1.6}
-main{max-width:1080px;margin:0 auto;padding:56px 24px 72px}
+main{max-width:1080px;margin:0 auto;padding:40px 24px 72px}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+nav a{padding:9px 18px;border:1px solid var(--line);border-radius:999px;color:var(--text);font-weight:600;font-size:.95rem;background:rgba(255,255,255,.04)}
+nav a.on{background:var(--orange);border-color:var(--orange);color:#fff}
+nav a:hover{text-decoration:none;border-color:rgba(255,98,1,.7)}
 .hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap;padding:40px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.04);box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .logo{background:#fff;border-radius:20px;padding:18px;width:220px;max-width:60vw;box-shadow:0 12px 32px rgba(0,0,0,.3)}
 .logo img{display:block;width:100%;height:auto}
@@ -22,7 +26,10 @@ a{color:var(--orange);font-weight:600;text-decoration:none}
 a:hover{text-decoration:underline}
 h2{font-size:1.6rem;margin:56px 0 6px}
 h2::before{content:"";display:block;width:52px;height:5px;border-radius:3px;background:var(--orange);margin-bottom:14px}
+h3{font-size:1.15rem;margin:28px 0 6px}
 .sub{color:var(--muted);margin:0 0 24px}
+.prose{color:var(--muted);max-width:780px}
+.prose strong{color:var(--text)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
 .stat{background:linear-gradient(160deg,var(--card),#0a2140);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:18px;padding:26px}
 .stat .num{font-size:2.6rem;font-weight:800;line-height:1;color:#fff}
@@ -37,52 +44,75 @@ h2::before{content:"";display:block;width:52px;height:5px;border-radius:3px;back
 .cat .median small{display:block;font-size:.78rem;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
 .bar{height:8px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:18px;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#ff8a3d,var(--orange))}
+table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:rgba(255,98,1,.14);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+tr:last-child td{border-bottom:none}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .cta{margin-top:56px;padding:34px;border-radius:20px;background:linear-gradient(120deg,var(--orange),#ff8a3d);color:#fff;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.cta h2{margin:0}
-.cta h2::before{display:none}
+.cta h2{margin:0}.cta h2::before{display:none}
 .cta p{margin:6px 0 0;color:rgba(255,255,255,.92)}
 .btn{display:inline-block;background:var(--navy);color:#fff;padding:14px 26px;border-radius:999px;font-weight:700;white-space:nowrap}
 .btn:hover{text-decoration:none;background:#0b2547}
 .disclosure{margin-top:56px;padding:26px 30px;border:1px dashed rgba(255,98,1,.55);border-radius:18px;background:rgba(255,98,1,.07);color:var(--muted)}
 .disclosure h2{margin-top:0;font-size:1.25rem;color:var(--text)}
-.disclosure p{margin:0}
+.disclosure p{margin:0 0 10px}.disclosure p:last-child{margin:0}
 footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:640px){main{padding:32px 16px 56px}.hero{padding:28px 22px}.logo{width:170px}}
+@media(max-width:640px){main{padding:24px 16px 56px}.hero{padding:28px 22px}.logo{width:170px}th,td{padding:10px}}
 </style>
 </head>
 <body>
 <main>
+<nav><a href="index.html" class=on>Price Index</a><a href="under-25.html">Under $25 data</a><a href="qc-data.html">QC photo data</a></nav>
+
 <header class="hero">
 <div class="logo"><img src="kakodrops-logo.png" alt="KakoDrops logo"></div>
 <div>
 <p class="eyebrow">Dataset notes &middot; Updated 15 Dec 2026</p>
 <h1>KakoDrops <span class="accent">Price Index</span></h1>
-<p class="intro">KakoDrops Price Index dataset notes. We run <a href="https://kakobuydrops.com/">kakobuydrops.com</a>, an independent catalogue. We are not KakoBuy.</p>
+<p class="intro">What shopping-agent finds actually cost, counted from our own catalogue. We run <a href="https://kakobuydrops.com/">kakobuydrops.com</a>, an independent catalogue. We are not KakoBuy. This page is the open dataset summary; <a href="https://kakobuydrops.com/guides/kakobuy-price-index/">how we count prices</a> is documented on the main site.</p>
 </div>
 </header>
 
 <section aria-labelledby="census">
 <h2 id="census">December 2026 census</h2>
-<p class="sub">Live catalogue count at 15 Dec 2026; median price from the 12 Dec 2026 census.</p>
+<p class="sub">Live catalogue count at 15 Dec 2026; prices from the 12 Dec 2026 census of 1,316 finds.</p>
 <div class="stats">
 <div class="stat"><div class="num">1,352</div><div class="label">Finds live on 15 Dec 2026</div></div>
 <div class="stat"><div class="num"><span>$</span>28.70</div><div class="label">Median price across all finds (12 Dec census)</div></div>
-<div class="stat"><div class="num">533</div><div class="label">Finds under $25 &mdash; about 39.4% of live finds<br><a href="https://kakobuydrops.com/finds-under-25/">Browse finds under $25 &rarr;</a></div></div>
+<div class="stat"><div class="num">533</div><div class="label">Finds under $25 &mdash; about 39.4% of live finds<br><a href="under-25.html">Under-$25 data breakdown &rarr;</a></div></div>
+<div class="stat"><div class="num">13,820</div><div class="label">QC and listing photos counted, median 9 per find<br><a href="qc-data.html">QC photo data &rarr;</a></div></div>
 </div>
+<p class="prose">The median is the number to plan around, not the average: a small number of expensive winter pieces pull the average up, while the typical find in the catalogue costs <strong>$28.70 before shipping</strong>. Almost four in ten finds sit under $25, which is why the <a href="https://kakobuydrops.com/finds-under-25/">under-$25 shelf</a> is the most-used entry point for a first order. At the other end, down jackets are the clear outlier category &mdash; see the winter section below.</p>
 </section>
 
 <section aria-labelledby="categories">
-<h2 id="categories">Category medians</h2>
-<p class="sub">Median price and find count for each category. Bars are scaled to the highest category median.</p>
-<div class="grid">
-<article class="cat"><h3>Jackets</h3><p class="finds">303 finds</p><div class="median">$39.24<small>Median price</small></div><div class="bar"><i style="width:45%"></i></div></article>
-<article class="cat"><h3>Hoodies</h3><p class="finds">260 finds</p><div class="median">$16.82<small>Median price</small></div><div class="bar"><i style="width:19%"></i></div></article>
-<article class="cat"><h3>T-shirts</h3><p class="finds">144 finds</p><div class="median">$14.57<small>Median price</small></div><div class="bar"><i style="width:17%"></i></div></article>
-<article class="cat"><h3>Jeans</h3><p class="finds">111 finds</p><div class="median">$29.12<small>Median price</small></div><div class="bar"><i style="width:34%"></i></div></article>
-<article class="cat"><h3>Down jackets</h3><p class="finds">89 finds</p><div class="median">$86.33<small>Median price</small></div><div class="bar"><i style="width:100%"></i></div></article>
-<article class="cat"><h3>Windbreakers</h3><p class="finds">55 finds</p><div class="median">$42.60<small>Median price</small></div><div class="bar"><i style="width:49%"></i></div></article>
-<article class="cat"><h3>Sweatshirts</h3><p class="finds">83 finds</p><div class="median">$29.12<small>Median price</small></div><div class="bar"><i style="width:34%"></i></div></article>
-</div>
+<h2 id="categories">Price census by category</h2>
+<p class="sub">Median price and find count per category, 12 Dec 2026 census. The last column compares each category median with the catalogue-wide median of $28.70.</p>
+<table>
+<thead><tr><th>Category</th><th class="n">Finds</th><th class="n">Median price</th><th class="n">Vs overall median</th></tr></thead>
+<tbody><tr><td>Jackets</td><td class="n">303</td><td class="n">$39.24</td><td class="n">1.4&times;</td></tr><tr><td>Hoodies</td><td class="n">260</td><td class="n">$16.82</td><td class="n">0.6&times;</td></tr><tr><td>T-shirts</td><td class="n">144</td><td class="n">$14.57</td><td class="n">0.5&times;</td></tr><tr><td>Jeans</td><td class="n">111</td><td class="n">$29.12</td><td class="n">1.0&times;</td></tr><tr><td>Down jackets</td><td class="n">89</td><td class="n">$86.33</td><td class="n">3.0&times;</td></tr><tr><td>Sweatshirts</td><td class="n">83</td><td class="n">$29.12</td><td class="n">1.0&times;</td></tr><tr><td>Windbreakers</td><td class="n">55</td><td class="n">$42.60</td><td class="n">1.5&times;</td></tr></tbody>
+</table>
+<div class="grid" style="margin-top:18px"><article class="cat"><h3>Jackets</h3><p class="finds">303 finds</p><div class="median">$39.24<small>Median price</small></div><div class="bar"><i style="width:45%"></i></div></article><article class="cat"><h3>Hoodies</h3><p class="finds">260 finds</p><div class="median">$16.82<small>Median price</small></div><div class="bar"><i style="width:19%"></i></div></article><article class="cat"><h3>T-shirts</h3><p class="finds">144 finds</p><div class="median">$14.57<small>Median price</small></div><div class="bar"><i style="width:17%"></i></div></article><article class="cat"><h3>Jeans</h3><p class="finds">111 finds</p><div class="median">$29.12<small>Median price</small></div><div class="bar"><i style="width:34%"></i></div></article><article class="cat"><h3>Down jackets</h3><p class="finds">89 finds</p><div class="median">$86.33<small>Median price</small></div><div class="bar"><i style="width:100%"></i></div></article><article class="cat"><h3>Sweatshirts</h3><p class="finds">83 finds</p><div class="median">$29.12<small>Median price</small></div><div class="bar"><i style="width:34%"></i></div></article><article class="cat"><h3>Windbreakers</h3><p class="finds">55 finds</p><div class="median">$42.60<small>Median price</small></div><div class="bar"><i style="width:49%"></i></div></article></div>
+<p class="prose">Two patterns matter for budgeting. First, the everyday categories cluster tightly: hoodies at $16.82 and T-shirts at $14.57 sit well below the overall median, while jeans and sweatshirts land almost exactly on it at $29.12. Second, outerwear is where money goes &mdash; jackets at $39.24, windbreakers at $42.60, and down jackets far above everything else. If your parcel is mostly hoodies and tees, the item subtotal will look nothing like a parcel built around winter outerwear, and the shipping bill will differ even more because outerwear is bulky.</p>
+</section>
+
+<section aria-labelledby="winter">
+<h2 id="winter">Winter is the expensive season</h2>
+<p class="sub">Down jackets: 89 finds, median $86.33 &mdash; roughly triple the catalogue median.</p>
+<p class="prose">A down jacket costs about <strong>three times the median find</strong>, and the photos rarely tell you why. Fill weight is invisible in a product picture: two jackets that look identical can differ by hundreds of grams of fill, and the listing text &mdash; total garment weight, fill ratio, shell fabric &mdash; is where the difference shows. That is why our <a href="https://kakobuydrops.com/winter-finds/">winter finds shortlist</a> leads with weight and construction notes instead of just prices, and why we recommend checking the QC photos for loft and stitching before paying. Budget for volume, too: a down jacket ships by dimensional weight with most agents, so the landed cost gap versus a hoodie is wider than the sticker gap.</p>
+</section>
+
+<section aria-labelledby="qc">
+<h2 id="qc">Photo depth is part of the price</h2>
+<p class="sub">13,820 photos across the census, a median of 9 per find.</p>
+<p class="prose">Cheap finds with two photos are a gamble; finds with a deep photo set let you check lining, zips, collar and cuffs, and the back panel before an agent spends your money. Our <a href="https://kakobuydrops.com/guides/kakobuy-qc-photos/">QC photo guide</a> walks through the four shots we check first, and the <a href="qc-data.html">QC data page</a> breaks down how photo depth is distributed across the catalogue.</p>
+</section>
+
+<section aria-labelledby="converter">
+<h2 id="converter">From a seller link to an order</h2>
+<p class="sub">Prices here are catalogue snapshots; ordering happens through a shopping agent.</p>
+<p class="prose">Every find starts as a Taobao, Weidian or 1688 seller link, and each agent wraps that link in its own format. Our <a href="https://kakobuydrops.com/tools/link-converter/">link converter for 15 shopping agents</a> documents how to turn a seller link into an orderable listing, including the failure cases &mdash; app-copied links without a clean item ID, dead listings, variant drift and price drift between the snapshot and checkout. Confirm the resolved listing shows the right item, colour, size range and live price before you pay.</p>
 </section>
 
 <section class="cta">
@@ -95,9 +125,9 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:v
 
 <section class="disclosure" aria-labelledby="disclosure">
 <h2 id="disclosure">Disclosure</h2>
-<p>We may earn a commission on qualifying purchases. Any commission does not change the price you pay.</p>
+<p>We run <a href="https://kakobuydrops.com/">kakobuydrops.com</a>, an independent catalogue of shopping-agent finds. We are not KakoBuy, and we are not affiliated with any brand shown in the catalogue. We do not sell or ship products; orders are placed with the shopping agent you choose.</p>
+<p>Order links may earn us a referral commission. Any commission does not change the price you pay. Every price on this page is a dated snapshot taken before shipping, agent fees and any customs charges, so check the live listing before you order.</p>
 </section>
-
 <footer>
 <span>KakoDrops Price Index &mdash; dataset notes</span>
 <span>Updated 2026-12-15 &middot; 1,352 finds live</span>

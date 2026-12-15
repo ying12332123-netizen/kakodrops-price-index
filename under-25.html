@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finds under $25 — KakoDrops data</title>
+<meta name="description" content="533 of 1,352 live finds under $25 (39.4%). Category medians against the $25 line, from the KakoDrops 12 Dec 2026 census.">
+<link rel="icon" type="image/png" href="kakodrops-logo.png">
+<style>
+:root{--orange:#ff6201;--navy:#07182e;--navy2:#0b2547;--card:#0e2c52;--line:rgba(255,255,255,.12);--text:#f4f7fb;--muted:#b8c7da}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 480px at 85% -10%,rgba(255,98,1,.28),transparent 60%),linear-gradient(180deg,var(--navy2),var(--navy) 420px);color:var(--text);line-height:1.6}
+main{max-width:1080px;margin:0 auto;padding:40px 24px 72px}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+nav a{padding:9px 18px;border:1px solid var(--line);border-radius:999px;color:var(--text);font-weight:600;font-size:.95rem;background:rgba(255,255,255,.04)}
+nav a.on{background:var(--orange);border-color:var(--orange);color:#fff}
+nav a:hover{text-decoration:none;border-color:rgba(255,98,1,.7)}
+.hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap;padding:40px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.04);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.logo{background:#fff;border-radius:20px;padding:18px;width:220px;max-width:60vw;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+.logo img{display:block;width:100%;height:auto}
+.eyebrow{color:var(--orange);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:0 0 8px}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.08;margin:0 0 14px}
+h1 .accent{color:var(--orange)}
+.intro{max-width:620px;color:var(--muted);font-size:1.08rem;margin:0}
+a{color:var(--orange);font-weight:600;text-decoration:none}
+a:hover{text-decoration:underline}
+h2{font-size:1.6rem;margin:56px 0 6px}
+h2::before{content:"";display:block;width:52px;height:5px;border-radius:3px;background:var(--orange);margin-bottom:14px}
+h3{font-size:1.15rem;margin:28px 0 6px}
+.sub{color:var(--muted);margin:0 0 24px}
+.prose{color:var(--muted);max-width:780px}
+.prose strong{color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.stat{background:linear-gradient(160deg,var(--card),#0a2140);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:18px;padding:26px}
+.stat .num{font-size:2.6rem;font-weight:800;line-height:1;color:#fff}
+.stat .num span{color:var(--orange)}
+.stat .label{color:var(--muted);margin-top:10px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.cat{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .15s ease,border-color .15s ease}
+.cat:hover{transform:translateY(-3px);border-color:rgba(255,98,1,.6)}
+.cat h3{margin:0 0 4px;font-size:1.12rem}
+.cat .finds{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+.cat .median{font-size:2rem;font-weight:800;color:var(--orange);line-height:1}
+.cat .median small{display:block;font-size:.78rem;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
+.bar{height:8px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:18px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#ff8a3d,var(--orange))}
+table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:rgba(255,98,1,.14);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+tr:last-child td{border-bottom:none}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.cta{margin-top:56px;padding:34px;border-radius:20px;background:linear-gradient(120deg,var(--orange),#ff8a3d);color:#fff;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{margin:0}.cta h2::before{display:none}
+.cta p{margin:6px 0 0;color:rgba(255,255,255,.92)}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:14px 26px;border-radius:999px;font-weight:700;white-space:nowrap}
+.btn:hover{text-decoration:none;background:#0b2547}
+.disclosure{margin-top:56px;padding:26px 30px;border:1px dashed rgba(255,98,1,.55);border-radius:18px;background:rgba(255,98,1,.07);color:var(--muted)}
+.disclosure h2{margin-top:0;font-size:1.25rem;color:var(--text)}
+.disclosure p{margin:0 0 10px}.disclosure p:last-child{margin:0}
+footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:640px){main{padding:24px 16px 56px}.hero{padding:28px 22px}.logo{width:170px}th,td{padding:10px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Price Index</a><a href="under-25.html" class=on>Under $25 data</a><a href="qc-data.html">QC photo data</a></nav>
+
+<header class="hero">
+<div class="logo"><img src="kakodrops-logo.png" alt="KakoDrops logo"></div>
+<div>
+<p class="eyebrow">Dataset notes &middot; Updated 15 Dec 2026</p>
+<h1>Finds under <span class="accent">$25</span></h1>
+<p class="intro">533 of the 1,352 live finds &mdash; about 39.4% of the catalogue &mdash; are priced under $25. This page breaks down where the cheap end of the catalogue actually sits, from the 12 Dec 2026 census.</p>
+</div>
+</header>
+
+<section aria-labelledby="shape">
+<h2 id="shape">The shape of the cheap end</h2>
+<p class="sub">Catalogue median $28.70; the under-$25 band is the catalogue's centre of gravity, not its clearance bin.</p>
+<div class="stats">
+<div class="stat"><div class="num">533</div><div class="label">Finds under $25 (15 Dec 2026)</div></div>
+<div class="stat"><div class="num">39.4<span>%</span></div><div class="label">Share of the 1,352 live finds</div></div>
+<div class="stat"><div class="num"><span>$</span>16.82</div><div class="label">Hoodie median &mdash; the deepest cheap category</div></div>
+<div class="stat"><div class="num"><span>$</span>14.57</div><div class="label">T-shirt median &mdash; cheapest category median</div></div>
+</div>
+<p class="prose">Hoodies dominate the cheap end: 260 finds at a $16.82 median means the typical hoodie is comfortably inside the under-$25 band, and hoodies alone account for a large share of the 533. T-shirts (144 finds, $14.57 median) are the other deep pool. By contrast, jeans and sweatshirts sit at a $29.12 median &mdash; just above the line &mdash; so only their cheaper half qualifies, and outerwear barely appears at all: jackets median $39.24, windbreakers $42.60, down jackets $86.33. In practice, an under-$25 parcel is a hoodies-and-tees parcel.</p>
+</section>
+
+<section aria-labelledby="table">
+<h2 id="table">Category medians against the $25 line</h2>
+<p class="sub">12 Dec 2026 census. Categories whose median sits under $25 are where most qualifying finds live.</p>
+<table>
+<thead><tr><th>Category</th><th class="n">Finds</th><th class="n">Median price</th><th class="n">Median under $25?</th></tr></thead>
+<tbody>
+<tr><td>T-shirts</td><td class="n">144</td><td class="n">$14.57</td><td class="n">Yes</td></tr>
+<tr><td>Hoodies</td><td class="n">260</td><td class="n">$16.82</td><td class="n">Yes</td></tr>
+<tr><td>Jeans</td><td class="n">111</td><td class="n">$29.12</td><td class="n">No</td></tr>
+<tr><td>Sweatshirts</td><td class="n">83</td><td class="n">$29.12</td><td class="n">No</td></tr>
+<tr><td>Jackets</td><td class="n">303</td><td class="n">$39.24</td><td class="n">No</td></tr>
+<tr><td>Windbreakers</td><td class="n">55</td><td class="n">$42.60</td><td class="n">No</td></tr>
+<tr><td>Down jackets</td><td class="n">89</td><td class="n">$86.33</td><td class="n">No</td></tr>
+</tbody>
+</table>
+</section>
+
+<section aria-labelledby="use">
+<h2 id="use">How to use the under-$25 band</h2>
+<p class="prose">Three rules from the data. First, <strong>consolidate</strong>: shipping is charged per parcel, so five $17 hoodies in one shipment land far cheaper per item than five separate orders. Second, <strong>check photo depth before price</strong>: at this end of the catalogue the difference between a good find and a return is usually visible in the QC set &mdash; our <a href="qc-data.html">QC photo data</a> shows the catalogue median is 9 photos per find, and we would not order a cheap find with far fewer. Third, <strong>confirm the live price</strong>: these are dated snapshots, and a find counted under $25 on 12 Dec can drift above the line by checkout. The live <a href="https://kakobuydrops.com/finds-under-25/">under-$25 shelf</a> is rechecked against current listings, and the <a href="https://kakobuydrops.com/tools/link-converter/">link converter</a> explains how to verify the resolved listing on your agent before paying.</p>
+<p class="prose">For the full method behind these numbers, see <a href="https://kakobuydrops.com/guides/kakobuy-price-index/">how we count prices</a> and the <a href="index.html">price index overview</a>.</p>
+</section>
+
+<section class="cta">
+<div>
+<h2>Browse the live under-$25 shelf</h2>
+<p>533 finds under $25, rechecked against live listings.</p>
+</div>
+<a class="btn" href="https://kakobuydrops.com/finds-under-25/">See finds under $25 &rarr;</a>
+</section>
+
+<section class="disclosure" aria-labelledby="disclosure">
+<h2 id="disclosure">Disclosure</h2>
+<p>We run <a href="https://kakobuydrops.com/">kakobuydrops.com</a>, an independent catalogue of shopping-agent finds. We are not KakoBuy, and we are not affiliated with any brand shown in the catalogue. We do not sell or ship products; orders are placed with the shopping agent you choose.</p>
+<p>Order links may earn us a referral commission. Any commission does not change the price you pay. Every price on this page is a dated snapshot taken before shipping, agent fees and any customs charges, so check the live listing before you order.</p>
+</section>
+<footer>
+<span>KakoDrops Price Index &mdash; dataset notes</span>
+<span>Updated 2026-12-15 &middot; 1,352 finds live</span>
+</footer>
+</main>
+</body>
+</html>
