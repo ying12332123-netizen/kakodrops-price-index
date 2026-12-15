@@ -4,34 +4,104 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KakoDrops Price Index</title>
+<meta name="description" content="KakoDrops Price Index dataset notes: December 2026 census of 1,316 finds, median prices by category.">
+<link rel="icon" type="image/png" href="kakodrops-logo.png">
+<style>
+:root{--orange:#ff6201;--navy:#07182e;--navy2:#0b2547;--card:#0e2c52;--line:rgba(255,255,255,.12);--text:#f4f7fb;--muted:#b8c7da}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(900px 480px at 85% -10%,rgba(255,98,1,.28),transparent 60%),linear-gradient(180deg,var(--navy2),var(--navy) 420px);color:var(--text);line-height:1.6}
+main{max-width:1080px;margin:0 auto;padding:56px 24px 72px}
+.hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap;padding:40px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.04);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.logo{background:#fff;border-radius:20px;padding:18px;width:220px;max-width:60vw;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+.logo img{display:block;width:100%;height:auto}
+.eyebrow{color:var(--orange);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:0 0 8px}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.08;margin:0 0 14px}
+h1 .accent{color:var(--orange)}
+.intro{max-width:620px;color:var(--muted);font-size:1.08rem;margin:0}
+a{color:var(--orange);font-weight:600;text-decoration:none}
+a:hover{text-decoration:underline}
+h2{font-size:1.6rem;margin:56px 0 6px}
+h2::before{content:"";display:block;width:52px;height:5px;border-radius:3px;background:var(--orange);margin-bottom:14px}
+.sub{color:var(--muted);margin:0 0 24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.stat{background:linear-gradient(160deg,var(--card),#0a2140);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:18px;padding:26px}
+.stat .num{font-size:2.6rem;font-weight:800;line-height:1;color:#fff}
+.stat .num span{color:var(--orange)}
+.stat .label{color:var(--muted);margin-top:10px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.cat{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .15s ease,border-color .15s ease}
+.cat:hover{transform:translateY(-3px);border-color:rgba(255,98,1,.6)}
+.cat h3{margin:0 0 4px;font-size:1.12rem}
+.cat .finds{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+.cat .median{font-size:2rem;font-weight:800;color:var(--orange);line-height:1}
+.cat .median small{display:block;font-size:.78rem;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
+.bar{height:8px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:18px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#ff8a3d,var(--orange))}
+.cta{margin-top:56px;padding:34px;border-radius:20px;background:linear-gradient(120deg,var(--orange),#ff8a3d);color:#fff;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{margin:0}
+.cta h2::before{display:none}
+.cta p{margin:6px 0 0;color:rgba(255,255,255,.92)}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:14px 26px;border-radius:999px;font-weight:700;white-space:nowrap}
+.btn:hover{text-decoration:none;background:#0b2547}
+.disclosure{margin-top:56px;padding:26px 30px;border:1px dashed rgba(255,98,1,.55);border-radius:18px;background:rgba(255,98,1,.07);color:var(--muted)}
+.disclosure h2{margin-top:0;font-size:1.25rem;color:var(--text)}
+.disclosure p{margin:0}
+footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:640px){main{padding:32px 16px 56px}.hero{padding:28px 22px}.logo{width:170px}}
+</style>
 </head>
 <body>
 <main>
-<h1>KakoDrops Price Index</h1>
-<p>KakoDrops Price Index dataset notes.</p>
-<p>We run <a href="https://kakobuydrops.com/">kakobuydrops.com</a>, an independent catalogue. We are not KakoBuy.</p>
-<h2>December 2026 census</h2>
-<ul>
-<li>Finds: 1,316</li>
-<li>Median price: $28.70</li>
-<li>Finds under $25: 533</li>
-</ul>
-<p>See <a href="https://kakobuydrops.com/guides/kakobuy-price-index/">the price index</a> for the full notes.</p>
-<h2>Category medians</h2>
-<table>
-<thead><tr><th>Category</th><th>Finds</th><th>Median</th></tr></thead>
-<tbody>
-<tr><td>Jackets</td><td>303</td><td>$39.24</td></tr>
-<tr><td>Hoodies</td><td>260</td><td>$16.82</td></tr>
-<tr><td>T-shirts</td><td>144</td><td>$14.57</td></tr>
-<tr><td>Jeans</td><td>111</td><td>$29.12</td></tr>
-<tr><td>Puffer jackets</td><td>89</td><td>$86.33</td></tr>
-<tr><td>Windbreakers</td><td>55</td><td>$42.60</td></tr>
-<tr><td>Sweatshirts</td><td>83</td><td>$29.12</td></tr>
-</tbody>
-</table>
-<h2>Disclosure</h2>
+<header class="hero">
+<div class="logo"><img src="kakodrops-logo.png" alt="KakoDrops logo"></div>
+<div>
+<p class="eyebrow">Dataset notes &middot; December 2026 census</p>
+<h1>KakoDrops <span class="accent">Price Index</span></h1>
+<p class="intro">KakoDrops Price Index dataset notes. We run <a href="https://kakobuydrops.com/">kakobuydrops.com</a>, an independent catalogue. We are not KakoBuy.</p>
+</div>
+</header>
+
+<section aria-labelledby="census">
+<h2 id="census">December 2026 census</h2>
+<p class="sub">Headline figures from the latest census of catalogue finds.</p>
+<div class="stats">
+<div class="stat"><div class="num">1,316</div><div class="label">Finds in the census</div></div>
+<div class="stat"><div class="num"><span>$</span>28.70</div><div class="label">Median price across all finds</div></div>
+<div class="stat"><div class="num">533</div><div class="label">Finds under $25 &mdash; about 40.5% of the census</div></div>
+</div>
+</section>
+
+<section aria-labelledby="categories">
+<h2 id="categories">Category medians</h2>
+<p class="sub">Median price and find count for each category. Bars are scaled to the highest category median.</p>
+<div class="grid">
+<article class="cat"><h3>Jackets</h3><p class="finds">303 finds</p><div class="median">$39.24<small>Median price</small></div><div class="bar"><i style="width:45%"></i></div></article>
+<article class="cat"><h3>Hoodies</h3><p class="finds">260 finds</p><div class="median">$16.82<small>Median price</small></div><div class="bar"><i style="width:19%"></i></div></article>
+<article class="cat"><h3>T-shirts</h3><p class="finds">144 finds</p><div class="median">$14.57<small>Median price</small></div><div class="bar"><i style="width:17%"></i></div></article>
+<article class="cat"><h3>Jeans</h3><p class="finds">111 finds</p><div class="median">$29.12<small>Median price</small></div><div class="bar"><i style="width:34%"></i></div></article>
+<article class="cat"><h3>Puffer jackets</h3><p class="finds">89 finds</p><div class="median">$86.33<small>Median price</small></div><div class="bar"><i style="width:100%"></i></div></article>
+<article class="cat"><h3>Windbreakers</h3><p class="finds">55 finds</p><div class="median">$42.60<small>Median price</small></div><div class="bar"><i style="width:49%"></i></div></article>
+<article class="cat"><h3>Sweatshirts</h3><p class="finds">83 finds</p><div class="median">$29.12<small>Median price</small></div><div class="bar"><i style="width:34%"></i></div></article>
+</div>
+</section>
+
+<section class="cta">
+<div>
+<h2>Read the full price index</h2>
+<p>Methodology, notes and the complete breakdown live on our main site.</p>
+</div>
+<a class="btn" href="https://kakobuydrops.com/guides/kakobuy-price-index/">See the price index &rarr;</a>
+</section>
+
+<section class="disclosure" aria-labelledby="disclosure">
+<h2 id="disclosure">Disclosure</h2>
 <p>We may earn a commission on qualifying purchases. Any commission does not change the price you pay.</p>
+</section>
+
+<footer>
+<span>KakoDrops Price Index &mdash; dataset notes</span>
+<span>December 2026 census &middot; 1,316 finds</span>
+</footer>
 </main>
 </body>
 </html>
