@@ -4,15 +4,18 @@ KakoDrops Price Index dataset notes.
 
 We run [kakobuydrops.com](https://kakobuydrops.com/), an independent catalogue. We are not KakoBuy.
 
-## December 2026 census
+## December 2026 census (19 Dec 2026)
 
-- Finds: 1,316
-- Median price: $28.70
-- Finds under $25: 533
+- Finds: 1,444
+- Median price: $29.00
+- Finds under $25: 564 (39.1%)
+- Under-$25 finds in three categories: 418 of 564 (74.1%)
 
-See [the price index](https://kakobuydrops.com/guides/kakobuy-price-index/) for the full notes.
+Census file: [census-2026-12-19.csv](census-2026-12-19.csv)
 
-## Category medians
+See [the price index](https://kakobuydrops.com/guides/kakobuy-price-index/) for the full notes, the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list of finds, and [finds under $25](https://kakobuydrops.com/finds-under-25/) for the budget pool.
+
+## Category medians (earlier December snapshot)
 
 | Category | Finds | Median |
 | --- | ---: | ---: |
