@@ -4,29 +4,40 @@ KakoDrops Price Index dataset notes.
 
 We run [kakobuydrops.com](https://kakobuydrops.com/), an independent catalogue. We are not KakoBuy.
 
-## December 2026 census (19 Dec 2026)
+## December 2026 census (20 Dec 2026)
 
-- Finds: 1,444
-- Median price: $29.00
-- Finds under $25: 564 (39.1%)
-- Under-$25 finds in three categories: 418 of 564 (74.1%)
+- Finds: 1,443
+- Size L offered by: 75.1% of finds
+- Size 3XL offered by: 6.7% of finds
+- Size cliff: L is about 11.2x as available as 3XL (68.4 percentage points apart)
+- Categories: 15; brands: 49
 
-Census file: [census-2026-12-19.csv](census-2026-12-19.csv)
+Census file: [census-2026-12-20.csv](census-2026-12-20.csv)
+
+Write-up: [The size cliff: L in 75.1% of 1,443 finds, 3XL in 6.7% (20 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/20/the-size-cliff-l-in-75-1-of-1443-finds-3xl-in-6-7-20-dec-2026-census/)
 
 See [the price index](https://kakobuydrops.com/guides/kakobuy-price-index/) for the full notes, the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list of finds, and [finds under $25](https://kakobuydrops.com/finds-under-25/) for the budget pool.
 
-## Category medians (earlier December snapshot)
+## Category medians (20 Dec 2026)
 
 | Category | Finds | Median |
 | --- | ---: | ---: |
-| Jackets | 303 | $39.24 |
-| Hoodies | 260 | $16.82 |
-| T-shirts | 144 | $14.57 |
-| Jeans | 111 | $29.12 |
-| Puffer jackets | 89 | $86.33 |
-| Windbreakers | 55 | $42.60 |
-| Sweatshirts | 83 | $29.12 |
+| Jackets | 332 | $39.24 |
+| Hoodies | 281 | $16.82 |
+| T-Shirts | 147 | $14.61 |
+| Jeans | 133 | $29.15 |
+| Down Jackets | 106 | $85.77 |
+| Sweaters | 93 | $26.46 |
+| Sweatshirts | 84 | $29.12 |
+| Track Jackets | 59 | $30.27 |
+| Shell Jackets | 54 | $41.49 |
+| Long-Sleeve | 46 | $21.31 |
+| Polo Shirts | 29 | $26.44 |
+| Shirts | 28 | $16.27 |
+| Casual Pants | 21 | $26.88 |
+| Cardigans | 18 | $30.94 |
+| Sets | 12 | $30.92 |
 
 ## Disclosure
 
-We may earn a commission on qualifying purchases. Any commission does not change the price you pay.
+We may earn a commission on qualifying purchases. Any commission does not change the price you pay. Sizes and prices are dated snapshots; size labels vary by seller, so check centimetre measurements before ordering.
