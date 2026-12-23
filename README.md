@@ -41,3 +41,16 @@ See [the price index](https://kakobuydrops.com/guides/kakobuy-price-index/) for 
 ## Disclosure
 
 We may earn a commission on qualifying purchases. Any commission does not change the price you pay. Sizes and prices are dated snapshots; size labels vary by seller, so check centimetre measurements before ordering.
+## Latest update (22 Dec 2026)
+
+| Metric | 22 Dec 2026 |
+| --- | ---: |
+| Finds counted (n) | 1,442 |
+| Median listed price | $29 |
+| Finds under $25 | 564 (39.1%) |
+| T-shirts under $25 | 100% |
+| Down jackets under $25 | 1.1% |
+
+The category cliff is the story: every T-shirt in the snapshot sits under $25, while only 1.1% of down jackets do. Budget by category, not by the $29 catalogue median. Browse the [spreadsheet of clothing finds](https://kakobuydrops.com/spreadsheet/) for the full list.
+
+Disclosure: KakoDrops is an independent catalogue. We are not KakoBuy and are not affiliated with KakoBuy or any brand shown. Links to our catalogue may be affiliate links; we may earn a commission on qualifying purchases at no extra cost to you. Figures measured 22 Dec 2026; prices change without notice.
