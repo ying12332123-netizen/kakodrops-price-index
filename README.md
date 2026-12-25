@@ -54,3 +54,19 @@ We may earn a commission on qualifying purchases. Any commission does not change
 The category cliff is the story: every T-shirt in the snapshot sits under $25, while only 1.1% of down jackets do. Budget by category, not by the $29 catalogue median. Browse the [spreadsheet of clothing finds](https://kakobuydrops.com/spreadsheet/) for the full list.
 
 Disclosure: KakoDrops is an independent catalogue. We are not KakoBuy and are not affiliated with KakoBuy or any brand shown. Links to our catalogue may be affiliate links; we may earn a commission on qualifying purchases at no extra cost to you. Figures measured 22 Dec 2026; prices change without notice.
+
+## Latest update (24 Dec 2026)
+
+| Metric | 24 Dec 2026 |
+| --- | ---: |
+| Finds counted (n) | 1,668 (+143) |
+| Median listed price | $29.12 |
+| p25 / p75 | $16.82 / $39.24 |
+| Finds under $25 | 664 (39.8%) |
+| Accessories | 112, of which 90 under $25 |
+
+Category medians: socks $5.23; gloves/caps $8.97; beanies $11.21; wallets $13.90; scarves $14.80; sunglasses $18.69; bags $29.90 (0 under $25); watches $47.69 (0 under $25); hoodies 292 finds, median $16.82; sneakers 87, median $56.80; down jackets 92, median $86.33. Example basket: $16.82 + $14.59 + $5.23 + $11.21 = $47.85.
+
+Census file: [census-2026-12-24.csv](census-2026-12-24.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) and [finds under $25](https://kakobuydrops.com/finds-under-25/).
+
+Disclosure: KakoDrops is an independent catalogue, not KakoBuy or any brand. Links may earn commission. Prices are a 24 Dec 2026 snapshot, shipping excluded. Seller photos are not QC.
