@@ -13,7 +13,6 @@ We run [kakobuydrops.com](https://kakobuydrops.com/), an independent catalogue. 
 - Categories: 15; brands: 49
 
 Census file: [census-2026-12-20.csv](census-2026-12-20.csv)
-
 Write-up: [The size cliff: L in 75.1% of 1,443 finds, 3XL in 6.7% (20 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/20/the-size-cliff-l-in-75-1-of-1443-finds-3xl-in-6-7-20-dec-2026-census/)
 
 See [the price index](https://kakobuydrops.com/guides/kakobuy-price-index/) for the full notes, the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list of finds, and [finds under $25](https://kakobuydrops.com/finds-under-25/) for the budget pool.
@@ -83,6 +82,6 @@ Brand ladder (median listed price by brand): AMI $15.70; Supreme $16.82; Adidas 
 
 ![Brand ladder chart, 27 Dec 2026: AMI $15.70, Supreme $16.82, Adidas $20.18 and Moncler $76.24 median listed prices](https://kakodropsdata.wordpress.com/wp-content/uploads/2026/12/brand-ladder-2026-12-27.png)
 
-Census file: [census-2026-12-27.csv](census-2026-12-27.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list, or the [finds under $25](https://kakobuydrops.com/finds-under-25/) shelf (Polish: [kakobuypl.pl/under25](https://kakobuypl.pl/under25)). Write-up: [Brand ladder: AMI $15.70 to Moncler $76.24 in 1,788 finds (27 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/27/brand-ladder-ami-15-70-to-moncler-76-24-in-1788-finds-27-dec-2026-census/).
+Census file: [census-2026-12-27.csv](census-2026-12-27.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list, or the [finds under $25](https://kakobuydrops.com/finds-under-25/) shelf (Polis[h: kakobuypl.pl/do-100-zl/](https://kakobuypl.pl/do-100-zl/)).   Write-up: [Brand ladder: AMI $15.70 to Moncler $76.24 in 1,788 finds (27 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/27/brand-ladder-ami-15-70-to-moncler-76-24-in-1788-finds-27-dec-2026-census/).
 
 Disclosure: KakoDrops is an independent catalogue, not KakoBuy or any brand. Links may earn commission on qualifying purchases; any commission does not change the price you pay. Prices are a 27 Dec 2026 snapshot and can change.
