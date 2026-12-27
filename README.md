@@ -70,3 +70,19 @@ Category medians: socks $5.23; gloves/caps $8.97; beanies $11.21; wallets $13.90
 Census file: [census-2026-12-24.csv](census-2026-12-24.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) and [finds under $25](https://kakobuydrops.com/finds-under-25/).
 
 Disclosure: KakoDrops is an independent catalogue, not KakoBuy or any brand. Links may earn commission. Prices are a 24 Dec 2026 snapshot, shipping excluded. Seller photos are not QC.
+
+## Latest update (27 Dec 2026)
+
+| Metric | 27 Dec 2026 |
+| --- | ---: |
+| Finds counted (n) | 1,788 |
+| Median listed price | $29.06 |
+| Finds under $25 | 693 (38.8%) |
+
+Brand ladder (median listed price by brand): AMI $15.70; Supreme $16.82; Adidas $20.18; Moncler $76.24.
+
+![Brand ladder chart, 27 Dec 2026: AMI $15.70, Supreme $16.82, Adidas $20.18 and Moncler $76.24 median listed prices](https://kakodropsdata.wordpress.com/wp-content/uploads/2026/12/brand-ladder-2026-12-27.png)
+
+Census file: [census-2026-12-27.csv](census-2026-12-27.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list, or the [finds under $25](https://kakobuydrops.com/finds-under-25/) shelf (Polish: [kakobuypl.pl/under25](https://kakobuypl.pl/under25)). Write-up: [Brand ladder: AMI $15.70 to Moncler $76.24 in 1,788 finds (27 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/27/brand-ladder-ami-15-70-to-moncler-76-24-in-1788-finds-27-dec-2026-census/).
+
+Disclosure: KakoDrops is an independent catalogue, not KakoBuy or any brand. Links may earn commission on qualifying purchases; any commission does not change the price you pay. Prices are a 27 Dec 2026 snapshot and can change.
