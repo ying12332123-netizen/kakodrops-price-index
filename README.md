@@ -82,6 +82,6 @@ Brand ladder (median listed price by brand): AMI $15.70; Supreme $16.82; Adidas 
 
 ![Brand ladder chart, 27 Dec 2026: AMI $15.70, Supreme $16.82, Adidas $20.18 and Moncler $76.24 median listed prices](https://kakodropsdata.wordpress.com/wp-content/uploads/2026/12/brand-ladder-2026-12-27.png)
 
-Census file: [census-2026-12-27.csv](census-2026-12-27.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list, or the [finds under $25](https://kakobuydrops.com/finds-under-25/) shelf (Polis[h: kakobuypl.pl/do-100-zl/](https://kakobuypl.pl/do-100-zl/)).   Write-up: [Brand ladder: AMI $15.70 to Moncler $76.24 in 1,788 finds (27 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/27/brand-ladder-ami-15-70-to-moncler-76-24-in-1788-finds-27-dec-2026-census/).
+Census file: [census-2026-12-27.csv](census-2026-12-27.csv). Browse the [spreadsheet](https://kakobuydrops.com/spreadsheet/) for the full list, or the [finds under $25](https://kakobuydrops.com/finds-under-25/) shelf  (Polish: [kakobuypl.pl/do-100-zl/](https://kakobuypl.pl/do-100-zl/)). Write-up: [Brand ladder: AMI $15.70 to Moncler $76.24 in 1,788 finds (27 Dec 2026 census)](https://kakodropsdata.wordpress.com/2026/12/27/brand-ladder-ami-15-70-to-moncler-76-24-in-1788-finds-27-dec-2026-census/).
 
 Disclosure: KakoDrops is an independent catalogue, not KakoBuy or any brand. Links may earn commission on qualifying purchases; any commission does not change the price you pay. Prices are a 27 Dec 2026 snapshot and can change.
